@@ -1,0 +1,101 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-color: #FFF0F5; /* fundal*/
+    color: #882D61;
+}
+
+hr {
+    width: 500px;
+    border-color: #FF69B4;
+}
+
+#title {
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+#board {
+    width: 350px;
+    height: 420px;
+    margin: 0 auto;
+    margin-top: 3px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.tile {
+    /* Box */
+    border: 2px solid #FF69B4; 
+    width: 60px;
+    height: 60px;
+    margin: 2.5px;
+
+    /* culori cand introduc literele */
+    color: #FF1493; 
+    font-size: 36px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.keyboard-row {
+    width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.key-tile {
+    width: 36px;
+    height: 40px;
+    margin: 1px;
+    border: 1px solid #FFB6C1;
+    background-color: #FCE4EC; /* culoare taste*/
+    color: #882D61;
+
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.enter-key-tile {
+    width: 76px;
+    height: 40px;
+    margin: 1px;
+    border: 1px solid #FFB6C1;
+    background-color: #FCE4EC;
+    color: #882D61;
+
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.correct {
+    /* Pozitie corecta roz aprins */
+    background-color: #ff00b3; 
+    color: white;
+    border-color: #FF0055;
+}
+
+.present {
+    /* Alta pozitie turcoaz */
+    background-color: #00C9A7; 
+    color: white;
+    border-color: #00C9A7;
+}
+
+.absent {
+    /* Nu apare gri */
+    background-color: #4A5568; 
+    color: white;
+    border-color: #4A5568;
+}
